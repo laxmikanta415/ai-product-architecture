@@ -22,7 +22,7 @@ They want a **personal AI workspace** that:
 
 ## Solution Summary
 
-<img src="./diagrams/high-level.png" />
+![High-level diagram](./diagrams/high-level.png)
 
 Otio.ai is a full-stack AI SaaS platform where:
 
@@ -35,7 +35,7 @@ Otio.ai is a full-stack AI SaaS platform where:
 
 ## System Design Overview
 
-<img src="./diagrams/in-depth.png" />
+![Low-level diagram](./diagrams/in-depth.png)
 
 The architecture is built to be **modular, scalable, and async-first**. Here’s the high-level breakdown:
 
